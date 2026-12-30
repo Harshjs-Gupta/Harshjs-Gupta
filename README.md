@@ -225,14 +225,17 @@ Exploring LLMs, AI agents, RAG systems and practical AI engineering concepts thr
 
 <br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Harshjs-Gupta&show_icons=true&hide_border=true&bg_color=FEE6C9&title_color=77563A&icon_color=3E1C0D&text_color=3E1C0D&rank_icon=github" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Harshjs-Gupta&show_icons=true&hide_border=true&bg_color=FEE6C9&title_color=77563A&icon_color=3E1C0D&text_color=3E1C0D&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Harshjs-Gupta&layout=compact&hide_border=true&bg_color=FEE6C9&title_color=77563A&text_color=3E1C0D&langs_count=8" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Harshjs-Gupta&layout=compact&hide_border=true&bg_color=FEE6C9&title_color=77563A&text_color=3E1C0D&langs_count=8" />
 
 <br/><br/>
 
 <img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=Harshjs-Gupta&hide_border=true&background=FEE6C9&ring=77563A&fire=77563A&currStreakLabel=3E1C0D&sideLabels=3E1C0D&currStreakNum=3E1C0D&sideNums=FEE6C9&dates=B89A7A" />
 
+<br/><br/>
+
+[![trophy](https://cdnsoft.net)](https://github.com/ryo-ma/github-profile-trophy)
 <br/><br/>
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Harshjs-Gupta&bg_color=FEE6C9&color=77563A&line=77563A&point=3E1C0D&area=true&hide_border=true" />
